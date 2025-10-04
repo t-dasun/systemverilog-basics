@@ -1,0 +1,33 @@
+# System Verilog Introduction 
+
+### Tools
+* EDA Playground online tool for simulation (aultanativly can download Vivado, Quartus, ModelSim)
+* Icarus Verilog `iverilog -g2012 -o mysim.vip full_adder.sv full_adder_tb.sv`
+* `vvp mysim.vip` to run simulation with icarus then open vcd file with `gtkwave dump.vcd `
+* VSCode as Text editor
+
+##### RTL Design (Register Transfer Level)
+    - A digital circuit is accurately described as text, using a hardware description language (HDL)
+
+#### CPU
+    - Powerful cores only few avaialable 
+    - Optimized for procedural, conditional code
+    - SISD, Run operating systems to manage a variety of tasks
+
+
+#### GPU
+    - Many small simple cores
+    - Each perform a simple computation
+    - SIMD
+
+#### SYNTHESIZABLE
+* `always_ff@(posedge clk);`
+
+
+#### NOT SYNTHESIZABLE
+* `forever,`
+* `#DELAY,`
+* `@(posedge clk);`
+* `randomize(),`
+* `$fdisplay()`
+* `$fopen()`

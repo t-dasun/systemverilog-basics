@@ -1,0 +1,5 @@
+# Ignore waveform dump files
+*.vcd
+
+# Ignore VIP simulation files
+*.vip
